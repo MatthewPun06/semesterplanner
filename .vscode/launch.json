@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "SemesterPlanner",
+      "request": "launch",
+      "mainClass": "SemesterPlanner",
+      "projectName": "semesterplanner_7af38130"
+    },
+    {
+      "type": "java",
+      "name": "Frame",
+      "request": "launch",
+      "mainClass": "Frame",
+      "projectName": "semesterplanner_7af38130"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/matthew/Library/CloudStorage/OneDrive-ThePennsylvaniaStateUniversity/PSU/Semester2/CMPSC221/SemesterPlanner/src/semesterplanner",
+      "program": "/Users/matthew/Library/CloudStorage/OneDrive-ThePennsylvaniaStateUniversity/PSU/Semester2/CMPSC221/SemesterPlanner/src/semesterplanner/build/Debug/outDebug"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+Violin Lesson,STRNG 100,gen-ed,1,280,280
+Violin Lesson,STRNG 100,gen-ed,1,520,400
+Elementary Statistics,STAT 200,math,4,0,100
+Intro to Psychology,PSYCH 100,gen-ed,3,280,460
+General Physics: Electricity and Magnetism,PHYS 212,cmpsc,4,100,220
+General Physics: Mechanics,PHYS 211,cmpsc,4,0,220
+Healthy Eating Patterns,NUTR 144,gen-ed,3,280,400
+Campus Orchestra,MUSIC 100,gen-ed,1,400,400
+Navigating Natural Disasters,METEO 1N,gen-ed,3,400,460
+Graph Theory,MATH 485,math,3,880,440
+Fourier Series and Partial Differential Equations,MATH 412,math,3,640,280
+Ordinary and Partial Differential Equations,MATH 251,math,4,520,280
+Matrices,MATH 220,math-cs,3,280,220
+Calculus With Analytic Geometry II,MATH 141,math-cs,4,100,160
+Calculus With Analytic Geometry I,MATH 140,math-cs,4,0,160
+Honors Seminar,HONOR 401H,pla,3,760,400
+The Role of Knowledge in Society,HONOR 301H,pla,3,640,400
+Developing Critical Thinking for Leadership,HONOR 201H,pla,2,520,340
+Rhetoric and Composition,ENGL 15,cmpsc,3,280,100
+Game and Inter Media,COMM 140,gen-ed,3,280,340
+Software Design Methods,CMPSC 483W,cmpsc,3,1120,160
+Operating Systems Design & Construction,CMPSC 473,cmpsc,3,880,160
+Introduction to Quantum Computing,CMPSC 466,cmpsc,3,1360,300
+Introduction to the Theory of Computation,CMPSC 464,cmpsc,3,760,340
+Programming Langauge Concepts,CMPSC 461,cmpsc,3,640,340
+Introduction to Computer and Network Security,CMPSC 443,math,3,1000,340
+Artificial Intelligence,CMPSC 442,math-cs,3,880,520
+Discrete Mathematics for Computer Science,CMPSC 360,math-cs,3,400,280
+Introduction to Systems Programming,CMPSC 311,cmpsc,3,520,160
+Object Oriented Programming with Web-Based Applications,CMPSC 221,cmpsc,3,400,220
+Programming and Computation II: Data Structures,CMPSC 132,math-cs,3,280,160
+Programming and Computation I: Fundamentals,CMPSC 131,math-cs,3,100,100
+Logic for Computer Science,CMPSC 111,cmpsc,1,400,160
+Commuincation Networks,CMPEN 362,cmpsc,3,660,220
+Computer Organization and Design,CMPEN 331,cmpsc,3,760,220
+Digital Design: Theory and Practice,CMPEN 270,cmpsc,4,520,100
+Level 1 Chinese C,CHNS 3,gen-ed,4,1000,280
+Level 1 Chinese B,CHNS 2,gen-ed,4,880,280
+Level 1 Chinese A,CHNS 1,gen-ed,4,760,280
+Effective Speech,CAS 100A,cmpsc,3,400,100
+Calculus and Vector Analysis,MATH 230,math-cs,4,380,720
+Introduction to Probabilty Theory,MATH 414,math-cs,3,640,660
+Introduction to Numerical Analysis I,CMPSC 455,math-cs,3,640,720
+Introduction to Mathematical Statistics,MATH 415,math-cs,3,760,560
+Machine Learning and Algorithmic AI,CMPSC 448,cmpsc,3,940,600
+Introduction to Numerical Analysis II,CMPSC 456,math-cs,3,760,720
+Concepts of Real Analysis,MATH 312,math,3,220,40
+Number Theory,MATH 467,math-cs,3,980,20
+Deep Learning Algorithms and Analysis,MATH 452,math,3,980,160
+Linear Programs and Related Problems,MATH 484,math,3,1120,80
+Effective Writing: Technical Writing,ENGL 202C,cmpsc,3,1420,560
+Data Structures and Algorithms,CMPSC 465,math-cs,3,520,220
+Advanced Algorithms,CMPSC 478,cmpsc,3,1380,380
+Software Security,CMPSC 447,cmpsc,3,1120,280
+Fundamentals of Computer Graphics,CMPSC 458,cmpsc,3,980,220
+Applications Programming,CMPSC 475,cmpsc,3,1240,220
